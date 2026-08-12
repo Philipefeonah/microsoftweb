@@ -1,0 +1,331 @@
+@font-face {
+    font-family: ourfonts;
+    src: url("../fonts/helvetica-255/Helvetica.ttf");
+}
+
+*{
+    margin: 0;
+
+}
+body{
+    font-family: ourfonts; 
+
+}
+nav{
+    display: flex;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding: 1.2% 0px 1% 0px;
+}
+nav a {
+    text-decoration: none;
+    color: #262626;
+    font-weight: 13px;
+    font-size: 13px;
+   
+}
+nav a:hover{
+    border-bottom: 2.5px solid black;
+
+}
+#logo a:hover{
+    border-bottom: 0px;
+}
+#logo img {
+    width: 100px;
+}
+.right-menu{
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+    
+}
+.left-menu{
+    display: flex;
+    gap: 20px;
+}
+
+
+#landing{
+    width: 100%;
+    height: 450px;
+    background-image: url(../img/image.png);
+    background-size: cover;
+}
+.landing-text{
+    margin-left: auto;
+    width: 35%;
+    padding-top: 8.5%;
+    padding-right: 4%;
+    font-size: 18px;
+    
+}
+.landing-text h1{
+    width: 100%;
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    
+    
+}
+.landing-text p{
+    margin-bottom: 1.8rem;
+    font-weight: 100;
+    font-size: 17px;
+    line-height: 1.5;
+    
+}
+.landing-text a{
+    background-color: #0067B8;
+    text-decoration: none;
+    color: white;
+    font-weight: 100;
+    padding: 10px;
+
+}
+.landing-text a:hover{
+    background-color: #005ba0;
+}
+
+.space{
+    height: 100px;
+}
+
+#features{
+    display: flex;
+    justify-content: center;
+    gap: 1.5%;
+   
+}
+.feature-items{
+   
+    width: 20%;
+}
+.feature-items img{
+    width: 100%;
+}
+.feature-text{
+    box-shadow: 2px 2px 8px rgba(211, 209, 209, 0.5);
+    height: 300px;
+    padding: 7%;
+    display: flex;
+    flex-direction: column;
+}
+.feature-text h1{
+    width: 100%;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+.feature-text p{
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 20%;
+}
+.features-links{
+    margin-top: auto;
+}
+
+
+.features-links a {
+    background-color: #0067B8;
+    text-decoration: none;
+     padding: 10px;
+     color: white;
+    
+} 
+
+
+/* .feature-items h1{
+    margin: 10px 0px 15px 0px;
+    font-size: 24px;
+    font-weight: 500;
+}
+.feature-items p{
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+.features-links a{
+    text-decoration: none;
+    color: #0067B8;
+    font-weight: 500;
+}
+.features-links a:hover{
+    text-decoration: underline;
+} */
+
+#landing-two{
+    width: 90%;
+    height: 450px;
+    background-image: url(../img/features/5.avif);
+    background-size: cover;
+   margin: 0 5%;
+
+   position: relative;
+
+}
+
+.landing-two-text{
+    position:absolute;
+    top:20%;
+    right: 6%;
+    width: 30%;
+    height: 30%;
+    padding: 5% 4%;
+    font-size: 18px;
+    box-shadow: 1px 2px 0px rgba(16, 16, 16, 0.13);
+    border: 1px solid white;
+   background-color: white;
+ 
+
+    
+    
+}
+.landing-two-text h1{
+    width: 100%;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color:black;
+   
+}
+
+.landing-two-text p{
+    margin-bottom: 1.8rem;
+    font-size: 15px;
+    
+}
+.landing-two-text a{
+   background-color: #0067B8;
+    text-decoration: none;
+    color: white;
+    font-weight: 100;
+    padding: 10px;
+    font-size: 15px;
+
+}
+.landing-two-text a:hover{
+    background-color: #005ba0;
+}
+.For-Business h1{
+    margin-left: 8%;
+    margin-bottom: 2%;
+    font-weight: 200;
+    
+    
+}
+
+#features-two{
+    display: flex;
+    justify-content: center;
+    gap: 1.5%;
+   
+}
+.feature-two-items{
+   
+    width: 20%;
+}
+.feature-two-items img{
+    width: 100%;
+}
+.feature-two-text{
+   box-shadow: 2px 2px 8px rgba(211, 209, 209, 0.5);
+    height: 300px;
+    padding: 7%;
+    display: flex;
+    flex-direction: column;
+}
+.feature-two-text h1{
+    width: 100%;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+.feature-two-text p{
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 20%;
+}
+.features-two-links{
+    margin-top: auto;
+}
+
+
+.features-two-links a {
+    background-color: #0067B8;
+    text-decoration: none;
+     padding: 10px 15px;
+     color: white;
+     font-size: 13px;
+    
+} 
+
+.Follow-Microsoft p{
+    margin-left: 8.5%;
+    margin-top: 5%;
+    word-spacing: 5px;
+
+}
+footer{
+    width: 100%;
+    height: 490px;
+    background-color: #f2f2f2;
+}
+.container{
+    display: flex;
+    width: 100%;  
+    padding: 2% 10% 10% 7% ;
+    line-height: 2.5;
+    gap: 5%;
+    color: grey;
+}
+.container h1{
+    font-size: 14px;
+    
+}
+.container p{
+    font-size: 12px;
+}
+
+
+.bottom-text{
+    display: flex;
+    font-size: 11px;
+    color: grey;
+    padding: 0px 10% 2% 7%;
+   
+    
+}
+.bottom-right{
+    display: flex;
+    margin-left: auto;
+    gap: 20px;
+}
+.bottom-left{
+    display: flex;
+     gap: 20px;
+}
+
+.bottom-left .fa-solid {
+    font-size: 1rem;
+    width: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
